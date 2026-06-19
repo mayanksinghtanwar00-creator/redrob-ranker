@@ -1,0 +1,92 @@
+Redrob Hackathon — Submission Metadata Template
+
+============================================================================
+
+Team identity
+
+============================================================================
+
+team_name: "IndicAgent-AI-Builders"
+
+primary_contact:
+name: "Mayank Singh Tanwar"
+email: "mayanksinghtanwar00@gmail.com"
+phone: "+91-9891388426"
+
+team_members:
+
+name: "Your Full Name"
+email: "your_email@gmail.com"
+role: "AI Systems Architect"
+
+============================================================================
+
+Code and reproducibility
+
+============================================================================
+
+github_repo: "https://github.com/YOUR_GITHUB_USER/IndicAgent-Ranking-Engine"
+sandbox_link: "https://huggingface.co/spaces/YOUR_GITHUB_USER/redrob-ranker"
+
+reproduce_command: "python rank.py"
+
+============================================================================
+
+Compute environment
+
+============================================================================
+
+compute:
+platform: "Local PC / Colab CPU"
+cpu_cores: 4
+ram_gb: 16
+python_version: "3.10.12"
+os: "Windows 11 / Ubuntu"
+uses_gpu_for_inference: false
+has_network_during_ranking: false
+pre_computation_required: false
+pre_computation_time_minutes: 0
+
+============================================================================
+
+AI tools declaration
+
+============================================================================
+
+ai_tools_used:
+
+"Claude"
+
+"Cursor"
+
+ai_usage_summary: |
+Used Claude to outline the heuristic rule engine and debug JSON nested schema structures.
+No candidate data was shared with external LLM APIs during computation.
+
+============================================================================
+
+Approach summary
+
+============================================================================
+
+methodology_summary: |
+An optimized, deterministic rule-based ranking engine structured for Redrob schemas.
+Features a robust multi-stage logical honeypot filter that isolates profile/skill
+durations and timeline anomalies instantly. Scopes candidate scores using a hybrid
+profile fit index prioritizing Pinecone, Milvus, and NLP stack experience while
+penalizing research-only and consulting service-only profiles. Employs platform
+behavior modifiers to yield available, highly active candidate sets under 2 seconds.
+Ties are cleanly broken in accordance with schema rules to pass server validation.
+
+============================================================================
+
+Declarations
+
+============================================================================
+
+declarations:
+read_submission_spec: true
+code_is_original_work: true
+no_collusion: true
+honeypot_check_done: true
+reproduction_tested: true
